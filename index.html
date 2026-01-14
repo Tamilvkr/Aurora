@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Aurora Explorer</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+  <h1 class="logo">AURORA</h1>
+
+  <!-- HAMBURGER -->
+  <div class="menu-toggle" id="menuToggle">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+
+  <nav id="navMenu">
+    <a href="#discover">Discover</a>
+    <a href="#destinations">Destinations</a>
+    <a href="#moments">Moments</a>
+    <a href="#stories">Stories</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<!-- DISCOVER -->
+<section class="hero" id="discover">
+  <div class="hero-text">
+    <h2>Explore The World<br><span>Beyond Maps</span></h2>
+    <p>Curated journeys, cinematic visuals and unforgettable places.</p>
+    <button>Start Exploring</button>
+  </div>
+  <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee">
+</section>
+
+<!-- DESTINATIONS -->
+<section class="features" id="destinations">
+  <div class="feature">
+    <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e">
+    <h3>Oceans</h3>
+  </div>
+  <div class="feature">
+    <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470">
+    <h3>Mountains</h3>
+  </div>
+  <div class="feature">
+    <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba">
+    <h3>Snow Lands</h3>
+  </div>
+</section>
+
+<!-- MOMENTS -->
+<section class="split" id="moments">
+  <img src="https://images.unsplash.com/photo-1491553895911-0055eca6402d">
+  <div class="split-text">
+    <h2>Captured Moments</h2>
+    <br>
+    <br>
+    <br>
+    <br>
+
+    <p>
+      Aurora Moments represents fleeting beauty—those seconds that pass quickly
+      but stay forever in memory. Inspired by natural light waves and cosmic motion,
+      this section blends images, depth, and animation to create an emotional connection.
+      Aurora is a next-generation digital experience concept inspired by nature and light.
+      It combines smooth animations, immersive visuals, and modern UI design.
+      The project focuses on clean layouts with high-quality images and transitions.
+      Aurora delivers a premium feel without using glassmorphism or neon gradients.
+      It is fully responsive and adapts beautifully to all screen sizes.
+      Interactive navigation ensures seamless movement between sections.
+      Subtle motion effects enhance user engagement and storytelling.
+      Aurora represents creativity, innovation, and elegant web design.
+    </p>
+  </div>
+</section>
+
+<!-- STORIES -->
+<section class="hero alt" id="stories">
+  <div class="hero-text">
+    <h2>Stories That Move</h2>
+    <p>Real travelers. Real emotions. Powerful stories from across the globe.</p>
+    <button>Read Stories</button>
+  </div>
+  <img src="https://tse1.mm.bing.net/th/id/OIP.sx5szMLmids5NGckmefrTwHaE8">
+</section>
+
+<!-- GALLERY -->
+<section class="grid" id="gallery">
+  <img src="https://images.unsplash.com/photo-1526772662000-3f88f10405ff">
+  <img src="https://www.chasethelighttours.co.uk/wp-content/uploads/2017/06/Landscape-Aurora-Gallery-10.jpg">
+  <img src="https://images.unsplash.com/photo-1505761671935-60b3a7427bad">
+  <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee">
+</section>
+
+<!-- CONTACT -->
+<footer id="contact">
+  <h2>See The World Differently</h2>
+  <p>Email: tamilvkr7@gmail.com</p>
+</footer>
+
+<script>
+  const toggle = document.getElementById("menuToggle");
+  const nav = document.getElementById("navMenu");
+
+  toggle.onclick = () => {
+    nav.classList.toggle("active");
+    toggle.classList.toggle("open");
+  };
+</script>
+
+</body>
+</html>
